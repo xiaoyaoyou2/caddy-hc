@@ -1,0 +1,1 @@
+SECRET_KEY=caddy_default_2024
